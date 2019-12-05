@@ -1,1 +1,3 @@
-The grid is a good way if you are trying to get something percise. All of these things will help you get a well rounded good looking website. Using
+The grid is a good way if you are trying to get something percise. All of these things will help you get a well rounded good looking website. Believe it makes everything a lot easier thing more vanilla css. You can also create boundaries and its just a overall very powerfull tool for doing everything you need.
+
+Using online resources to practice takes a littel bit to get the hang of it but will stick with you the more you use it. Everybody should be able and needs to learn the grid box. A few days with a littel bit of time each day should get you up to speed on it.
