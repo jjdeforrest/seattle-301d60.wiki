@@ -1,0 +1,1 @@
+The grid is a good way if you are trying to get something percise. All of these things will help you get a well rounded good looking website. Using
