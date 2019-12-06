@@ -1,0 +1,3 @@
+Instaleld heroku most of it was pretty smooth. Had some issues with the some permission used force in some cases and worked fine after that. Herkou is a good way to scale and deploy apps at will. Instead of waisting a lot of personal time, resources and money this is a better way to get to the finish line in a better way.
+
+Allowing you to build server side at ease has been a game changer for smaller people and startups to get to the finish line and keep the bigger companies on edge. Which healthy competition is good because it makes us tap into the instict of adapt or die. So it makes us check are self so we constantly improve.
