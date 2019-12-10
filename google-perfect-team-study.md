@@ -1,0 +1,1 @@
+A lot of the study summed up on how a perfect teams comes from ones that work together. If you don't work together and respect each others views and opinions you will have everything fall apart. Having a good team
