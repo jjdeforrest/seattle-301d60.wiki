@@ -1,0 +1,3 @@
+The sql databases is virutally how the internet works in lamer terms. Without it we wouldn't be able to do anything. It also is another element to learn but will save you a bunch of time in how to bring in other peoples databases so you don't have to create your own. Also it helps with mass communication because you can use other peoples data and collaborate and work together. 
+
+Its safe to say without the sql databases are internet wouldn't be what it is today. It wouldn't be pratical for everybody to have mass server to store and run all their own data and physically copy and transport data to give to one another. Is what makes or modern day technology possibly.
