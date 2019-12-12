@@ -1,0 +1,3 @@
+Refractoring is a pain because you feel like you are waisting time. However its a lot like writing a paper. The rough draft gets the job done but not very effecient in getting the point across. The process of going over things again will make things more effecient and more readable so everybody can get stuff across more clearly.
+
+This will be very important in big projects with many team members. What may be understanable to one person probably wont be understanabel to someone else. Coding is a lot like cursive everybody has their own way of doing it and all looks unique. However we all have a standard font that everybody uses that everybody can read. Refractoring is a way to make something work to everybody can work with.
