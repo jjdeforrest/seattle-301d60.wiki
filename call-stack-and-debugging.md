@@ -1,1 +1,3 @@
-fdsd
+The call stacks method to the madness is using first in and last out. So in other words last one to go in and first to be processed. However different browsers etc have a limit of what they will try to run at once so they can effeciently operate and not in other words become gridlocked.
+
+In the end it can only handle once task at a time. So when you are writing your code you got to keep that in mind and not try to overwhelm it by thinking the information comes at it multiple times and process it all at once.
