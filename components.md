@@ -1,1 +1,1 @@
-This will help 
+This will help you better organize everything you need. Especially as projects get bigger and bigger it will become harder to manage. Using partials will help you organize everything in the beginning it is a pain but over the long term will help you. Especailly as you work with groups breaking everything up to partials will allow everybody to do their part without all the issues of merging and breaking the code. All of this will help you with everything you need to do.
