@@ -1,1 +1,3 @@
-db
+Database normilzation is the process of orgnizing the data in a way to were anybody can read it and understand it. For example if you have information you wouldn't want to just write down everything on a piece of paper. Also you wouldn't want to break up the information in a way its so small and just have it sit all in a bucket and you end up trying to piece it all together. 
+
+You need to organize it in a way its easily readibale and accessible including the right amount of information but not to much or little. With the world becoming more connected more and more information is flowing around and the more organized it needs to be. Why certain things on forms like requiremnets help you keep it organized so you can look it up later and not lack important key information.
